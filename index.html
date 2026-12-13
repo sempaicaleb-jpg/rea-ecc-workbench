@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>REA × ECC — Lisons les logiciels</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="demo-banner">🎬 <b>Mode démo</b> — console rejouant une vraie session du sandbox (l'orchestration REA/ECC complète tourne en local, voir README)</div>
+
+<section class="hero">
+  <video autoplay muted loop playsinline poster="assets/hero.jpg">
+    <source src="assets/hero-bg.mp4" type="video/mp4">
+  </video>
+  <div class="hero-veil"></div>
+  <div class="hero-content">
+    <p class="kicker">Workbench local · REA 7.1 × ECC 2.2</p>
+    <h1>Toute application a<br><span>une histoire.</span><br>Lisons-la.</h1>
+    <p class="sub">Un agent qui devine ment deux fois. Ici, chaque affirmation vient d'une
+    <b>Evidence signée</b> : le binaire est lu, le graphe est scellé, la preuve est datée.</p>
+    <div class="cta">
+      <a href="#acte-1" class="btn primary">Commencer l'enquête</a>
+      <a href="#console" class="btn ghost">Ouvrir la console ↓</a>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div><b data-count="228">0</b><span>commandes REA</span></div>
+    <div><b data-count="72">0</b><span>agents ECC</span></div>
+    <div><b data-count="328">0</b><span>skills ECC</span></div>
+    <div><b data-count="4">0</b><span>serveurs MCP</span></div>
+  </div>
+</section>
+
+<main>
+  <section id="acte-1" class="story reveal">
+    <div class="story-grid">
+      <div class="story-text">
+        <p class="act">Acte I</p>
+        <h2>L'agent voit la surface.<br>Le logiciel vit en dessous.</h2>
+        <p>Un bundle JavaScript compile des décisions : clés API oubliées, endpoints privés,
+        logique de licence. Un binaire natif garde ses algorithmes en machine code.
+        Les captures d'écran ne racontent rien de tout ça.</p>
+        <ul class="pain">
+          <li>« C'est probablement authentifié avec un JWT » — <i>deviné</i></li>
+          <li>« Cette DLL semble faire du chiffrement » — <i>deviné</i></li>
+          <li>« L'app envoie sûrement ses données ici » — <i>deviné</i></li>
+        </ul>
+      </div>
+      <figure class="story-media tilt"><img src="assets/hero.jpg" alt="Vue radiographique d'une application"></figure>
+    </div>
+  </section>
+
+  <section class="story alt reveal" id="acte-2">
+    <div class="story-grid reverse">
+      <figure class="story-media tilt"><img src="assets/evidence.jpg" alt="Preuves extraites du code"></figure>
+      <div class="story-text">
+        <p class="act">Acte II</p>
+        <h2>REA transforme le binaire<br>en faits vérifiables.</h2>
+        <p>Pointez une cible : app JavaScript/Electron, binaire ELF/PE/Mach-O, APK, WASM.
+        REA lit sans exécuter, et rend chaque réponse sous forme d'<b>Evidence</b> :
+        fonction par fonction, endpoint par endpoint, avec empreintes SHA-256 et limites déclarées.</p>
+        <div class="chips">
+          <span class="chip js">JS / Electron · graphe statique</span>
+          <span class="chip native">Natif · Ghidra 12.2 + Kuna 1.1000</span>
+          <span class="chip apk">Android · jadx 1.5.7</span>
+          <span class="chip wasm">WASM · WABT 1.0.42</span>
+          <span class="chip net">Réseau · mitmproxy 12.3</span>
+        </div>
+        <p class="proof">Déjà prouvé ici : une clé de licence reconstruite depuis le pseudocode
+        Kuna a été <b>acceptée par le binaire</b> — <code>RDAA-AAAA-AAAA-AAAA</code> → <code>VALID</code>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="story reveal" id="acte-3">
+    <div class="story-grid">
+      <div class="story-text">
+        <p class="act">Acte III</p>
+        <h2>ECC transforme la preuve<br>en méthode d'équipe.</h2>
+        <p>La preuve sans discipline s'évapore. ECC installe le métier :
+        72 agents spécialisés (plan, revue, sécurité, build-repair), 328 skills,
+        des hooks qui bloquent les raccourcis, une mémoire de session.
+        L'enquête devient un processus reproductible — pas une intuition.</p>
+        <div class="flow">
+          <span>Cadrer</span><i>→</i><span>Analyser</span><i>→</i><span>Prouver</span><i>→</i><span>Revue</span><i>→</i><span>Mémoriser</span>
+        </div>
+      </div>
+      <figure class="story-media tilt"><img src="assets/control.jpg" alt="Salle de contrôle des agents"></figure>
+    </div>
+  </section>
+
+  <section id="console" class="reveal">
+    <h2 class="console-title">La console — vive, maintenant</h2>
+    <p class="muted center">Chaque bouton interroge le vrai stack installé dans ce sandbox.</p>
+
+    <div class="cards">
+      <div class="card" id="card-rea"><h3>REA</h3><p class="loading">chargement…</p></div>
+      <div class="card" id="card-ecc"><h3>ECC</h3><p class="loading">chargement…</p></div>
+      <div class="card" id="card-mcp"><h3>MCP · Claude Code</h3><p class="loading">chargement…</p></div>
+    </div>
+
+    <div class="panel">
+      <h3>Lancer une analyse</h3>
+      <div class="row">
+        <select id="kind">
+          <option value="rea-js">REA — Application JavaScript/Electron</option>
+          <option value="rea-analyze">REA — Analyse générique (binaire/dir)</option>
+          <option value="ecc-consult">ECC — Recommandation de composants</option>
+        </select>
+        <input id="target" placeholder="chemin sous /workspace (ex: demo-js)" value="demo-js">
+        <button id="run">Lancer</button>
+      </div>
+      <p class="hint">Cibles autorisées : sous-dossiers de /workspace · Evidence persistées dans evidence-store/</p>
+    </div>
+
+    <div class="panel" id="last-summary" hidden>
+      <h3>Résumé Evidence — vue officielle REA</h3>
+      <pre id="summary-out"></pre>
+    </div>
+
+    <div class="panel">
+      <h3>Jobs</h3>
+      <div id="jobs-list"><p class="muted">Aucun job.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><b>REA-ECC Workbench</b> · loopback 127.0.0.1 · zéro dépendance npm</p>
+  <p class="muted">Visuels : générés par IA · Vidéo hero : Mixkit (licence gratuite, sans attribution)</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
