@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080a0c">
+  <meta name="description" content="APEX — a new standard for extraordinary automobiles. Discover the Porsche 911 GT3, Ferrari 296 GTB and Bugatti Chiron Pur Sport.">
+  <title>APEX — The Future of Car Dealerships</title>
+  <link rel="preload" href="assets/bugatti-chiron-rear.jpg" as="image">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <a class="brand" href="#top" aria-label="APEX home">
+      <svg class="brand-mark" viewBox="0 0 42 38" aria-hidden="true">
+        <path d="M21 2 40 36H2L21 2Z" fill="none" stroke="currentColor" stroke-width="3"/>
+        <path d="m21 13 9 17H12l9-17Z" fill="currentColor"/>
+      </svg>
+      <span>APEX</span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span>
+      <span class="sr-only">Toggle navigation</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="#collection">Collection</a>
+      <a href="#experience">Experience</a>
+      <a href="#showroom">Showroom</a>
+      <a class="nav-cta" href="#collection">Find your car <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow">APEX / PRIVATE AUTOMOBILE ATELIER</p>
+        <h1>The <span>FUTURE</span><br>of <span>CAR</span> dealerships</h1>
+        <p class="hero-copy">A new standard for extraordinary machines. Discover, configure and experience automotive icons.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#collection">Explore the collection <span aria-hidden="true">→</span></a>
+          <a class="button button-ghost" href="#experience"><span class="play-icon" aria-hidden="true"></span> The APEX experience</a>
+        </div>
+      </div>
+      <a class="hero-feature" href="#chiron">
+        <span class="eyebrow">FEATURED / 03</span>
+        <strong>Bugatti Chiron Pur Sport</strong>
+        <span>1,500 PS <i></i> 8.0L W16</span>
+        <span class="round-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="scroll-cue" href="#collection"><span>SCROLL TO DISCOVER</span><i aria-hidden="true"></i></a>
+    </section>
+
+    <section class="collection section" id="collection">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE COLLECTION / 01</p>
+          <h2>Extraordinary<br>by nature.</h2>
+        </div>
+        <p>Three icons. Three philosophies. One uncompromising standard.<br>Explore the machines that define the APEX collection.</p>
+      </div>
+
+      <div class="collection-stage" id="collection-stage" aria-roledescription="carousel" aria-label="Featured automobiles">
+        <article class="car-slide is-active" data-slide="0" aria-hidden="false">
+          <div class="car-visual porsche-visual">
+            <span class="ghost-title" aria-hidden="true">911 GT3</span>
+            <img src="assets/porsche-911-gt3.jpg" alt="Blue Porsche 911 GT3" width="1600" height="1074">
+            <span class="image-index">01 / PORSCHE</span>
+          </div>
+          <div class="car-copy">
+            <p class="eyebrow">PORSCHE / STUTTGART</p>
+            <h3>911 GT3</h3>
+            <p class="car-tagline">Track-bred. Road-legal.</p>
+            <p class="car-description">A naturally aspirated flat-six, rear-axle steering and a chassis honed by motorsport. The 911 GT3 is precision without compromise.</p>
+            <dl class="spec-list">
+              <div><dt>Engine</dt><dd>4.0L flat-six</dd></div>
+              <div><dt>Power</dt><dd>510 PS</dd></div>
+              <div><dt>Max. rpm</dt><dd>9,000</dd></div>
+            </dl>
+            <a class="text-link" href="https://www.porsche.com/international/models/911/911-gt3-models/911-gt3/" target="_blank" rel="noreferrer">Official model page <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="car-slide" data-slide="1" aria-hidden="true" hidden>
+          <div class="car-visual ferrari-visual">
+            <span class="ghost-title" aria-hidden="true">296 GTB</span>
+            <img src="assets/ferrari-296-gtb.jpg" alt="Red Ferrari 296 GTB" width="1600" height="890" loading="lazy">
+            <span class="image-index">02 / FERRARI</span>
+          </div>
+          <div class="car-copy">
+            <p class="eyebrow">FERRARI / MARANELLO</p>
+            <h3>296 GTB</h3>
+            <p class="car-tagline">A new V6 era.</p>
+            <p class="car-description">A compact plug-in hybrid V6 delivers immediate response and a distinctive soundtrack, wrapped in Ferrari’s purest Berlinetta form.</p>
+            <dl class="spec-list">
+              <div><dt>Engine</dt><dd>2.9L V6 PHEV</dd></div>
+              <div><dt>Power</dt><dd>830 CV</dd></div>
+              <div><dt>0–100 km/h</dt><dd>2.9 s</dd></div>
+            </dl>
+            <a class="text-link" href="https://www.ferrari.com/en-EN/auto/296-gtb" target="_blank" rel="noreferrer">Official model page <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="car-slide" data-slide="2" aria-hidden="true" hidden>
+          <div class="car-visual bugatti-visual">
+            <span class="ghost-title" aria-hidden="true">CHIRON</span>
+            <img src="assets/bugatti-chiron.jpg" alt="Black Bugatti Chiron Pur Sport" width="1600" height="838" loading="lazy">
+            <span class="image-index">03 / BUGATTI</span>
+          </div>
+          <div class="car-copy">
+            <p class="eyebrow">BUGATTI / MOLSHEIM</p>
+            <h3>Chiron Pur Sport</h3>
+            <p class="car-tagline">Pure performance.</p>
+            <p class="car-description">The W16 icon, recalibrated for agility. A stiffer chassis and shorter gearing bring a new intensity to every corner.</p>
+            <dl class="spec-list">
+              <div><dt>Engine</dt><dd>8.0L W16</dd></div>
+              <div><dt>Power</dt><dd>1,500 PS</dd></div>
+              <div><dt>0–100 km/h</dt><dd>2.3 s</dd></div>
+            </dl>
+            <a class="text-link" href="https://www.bugatti.com/en/models/chiron-pur-sport" target="_blank" rel="noreferrer">Official model page <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+
+      <div class="carousel-controls">
+        <div class="carousel-dots" role="group" aria-label="Choose a vehicle">
+          <button class="carousel-dot is-active" type="button" data-carousel-to="0" aria-label="Show Porsche 911 GT3" aria-pressed="true"><span>01</span></button>
+          <button class="carousel-dot" type="button" data-carousel-to="1" aria-label="Show Ferrari 296 GTB" aria-pressed="false"><span>02</span></button>
+          <button class="carousel-dot" type="button" data-carousel-to="2" aria-label="Show Bugatti Chiron Pur Sport" aria-pressed="false"><span>03</span></button>
+        </div>
+        <p class="carousel-count" aria-live="polite"><span id="carousel-current">01</span> / 03</p>
+        <div class="carousel-arrows">
+          <button type="button" data-carousel="prev" aria-label="Previous vehicle">←</button>
+          <button type="button" data-carousel="next" aria-label="Next vehicle">→</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="chiron-feature section" id="chiron">
+      <div class="chiron-copy">
+        <p class="eyebrow">BUGATTI / THE ICON, RECALIBRATED</p>
+        <h2>CHIRON<br><span>PUR SPORT</span></h2>
+        <p>More agility. More downforce. More driver involvement. The Chiron Pur Sport is engineered around the purest driving experience.</p>
+        <dl class="feature-specs">
+          <div><dt>8.0L</dt><dd>W16 engine</dd></div>
+          <div><dt>1,500</dt><dd>PS</dd></div>
+          <div><dt>1,600</dt><dd>Nm torque</dd></div>
+          <div><dt>2.3s</dt><dd>0–100 km/h</dd></div>
+        </dl>
+        <a class="button button-primary" href="https://newsroom.bugatti.com/press-releases/bugatti-chiron-pur-sport-test-drives-at-the-hockenheimring" target="_blank" rel="noreferrer">Technical story <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="chiron-media">
+        <span class="chiron-word" aria-hidden="true">CHIRON</span>
+        <img class="chiron-main" src="assets/bugatti-chiron.jpg" alt="Bugatti Chiron Pur Sport side profile" width="1600" height="838" loading="lazy">
+        <img class="chiron-inset" src="assets/bugatti-chiron-rear.jpg" alt="Blue Bugatti Chiron Pur Sport rear view" width="1600" height="893" loading="lazy">
+        <span class="media-caption">MOLSHEIM / FRANCE</span>
+      </div>
+    </section>
+
+    <section class="experience" id="experience">
+      <div class="experience-shade" aria-hidden="true"></div>
+      <div class="experience-content">
+        <svg class="experience-mark" viewBox="0 0 42 38" aria-hidden="true">
+          <path d="M21 2 40 36H2L21 2Z" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="m21 13 9 17H12l9-17Z" fill="currentColor"/>
+        </svg>
+        <p class="eyebrow">THE APEX EXPERIENCE</p>
+        <h2>Beyond the<br>showroom.</h2>
+        <p>Immersive presentations. Personal guidance.<br>Every detail, considered.</p>
+        <button class="button button-light" id="open-experience" type="button"><span class="play-icon" aria-hidden="true"></span> View the experience</button>
+      </div>
+      <span class="experience-side-label" aria-hidden="true">APEX / IMMERSIVE COLLECTION</span>
+    </section>
+
+    <section class="showroom section" id="showroom">
+      <div class="showroom-media">
+        <img src="assets/apex-showroom.jpg" alt="Modern luxury automobile showroom with performance cars" width="1600" height="1143" loading="lazy">
+        <span class="showroom-badge">APEX<br><small>SHOWROOM</small></span>
+      </div>
+      <div class="showroom-copy">
+        <p class="eyebrow">THE SHOWROOM / 02</p>
+        <h2>A showroom<br>without boundaries.</h2>
+        <p>Designed around the car. Built around you. APEX brings clarity to every step, from the first look to the final detail.</p>
+        <ul class="value-list">
+          <li><span>01</span><div><strong>Curated selection</strong><p>Extraordinary machines, chosen for their character.</p></div></li>
+          <li><span>02</span><div><strong>Technical expertise</strong><p>Verified specifications and honest guidance.</p></div></li>
+          <li><span>03</span><div><strong>Private viewings</strong><p>A considered experience, at your pace.</p></div></li>
+        </ul>
+        <a class="text-link" href="#collection">Discover the collection <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a class="brand" href="#top" aria-label="APEX home">
+        <svg class="brand-mark" viewBox="0 0 42 38" aria-hidden="true">
+          <path d="M21 2 40 36H2L21 2Z" fill="none" stroke="currentColor" stroke-width="3"/>
+          <path d="m21 13 9 17H12l9-17Z" fill="currentColor"/>
+        </svg>
+        <span>APEX</span>
+      </a>
+      <p>The future of car dealerships.</p>
+      <nav aria-label="Footer navigation">
+        <a href="#collection">Collection</a>
+        <a href="#experience">Experience</a>
+        <a href="#showroom">Showroom</a>
+      </nav>
+    </div>
+    <details class="credits">
+      <summary>Photography, licences &amp; technical sources</summary>
+      <div class="credits-grid">
+        <div>
+          <h3>Photography / Wikimedia Commons</h3>
+          <ul>
+            <li><a href="https://commons.wikimedia.org/wiki/File:2021_Shark_Blue_Porsche_911_GT3.jpg" target="_blank" rel="noreferrer">Porsche 911 GT3</a> — MrWalkr, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>.</li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:2022_Ferrari_296_GTB_1.jpg" target="_blank" rel="noreferrer">Ferrari 296 GTB</a> and <a href="https://commons.wikimedia.org/wiki/File:2022_Ferrari_296_GTB_10.jpg" target="_blank" rel="noreferrer">detail view</a> — Calreyn88, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>.</li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:2022_Bugatti_Chiron_Pur_Sport.jpg" target="_blank" rel="noreferrer">Bugatti Chiron Pur Sport</a> and <a href="https://commons.wikimedia.org/wiki/File:2021_Bugatti_Chiron_Pur_Sport_SP24_Rear.jpg" target="_blank" rel="noreferrer">rear view</a> — MrWalkr, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>.</li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Ratnak_Luxury_Car_Showroom.jpg" target="_blank" rel="noreferrer">Showroom</a> — Ratnakluxurycardealer.bio, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noreferrer">CC0</a>.</li>
+          </ul>
+          <p>Photographs have been resized and cropped for this concept. Adapted images remain under CC BY-SA 4.0 where applicable.</p>
+        </div>
+        <div>
+          <h3>Technical specifications</h3>
+          <ul>
+            <li><a href="https://www.porsche.com/international/models/911/911-gt3-models/911-gt3/" target="_blank" rel="noreferrer">Porsche 911 GT3</a></li>
+            <li><a href="https://www.ferrari.com/en-EN/auto/296-gtb" target="_blank" rel="noreferrer">Ferrari 296 GTB</a></li>
+            <li><a href="https://newsroom.bugatti.com/press-releases/bugatti-chiron-pur-sport-test-drives-at-the-hockenheimring" target="_blank" rel="noreferrer">Bugatti Chiron Pur Sport</a></li>
+          </ul>
+          <p>Independent concept inspired by the supplied reference. Not affiliated with Porsche, Ferrari or Bugatti. Vehicle trademarks belong to their owners.</p>
+        </div>
+      </div>
+    </details>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> APEX Concept</span>
+      <span>Designed for the drive.</span>
+    </div>
+  </footer>
+
+  <dialog class="experience-dialog" id="experience-dialog" aria-labelledby="experience-dialog-title">
+    <div class="dialog-shell">
+      <button class="dialog-close" id="close-experience" type="button" aria-label="Close experience">×</button>
+      <p class="eyebrow">APEX / THE EXPERIENCE</p>
+      <h2 id="experience-dialog-title">Three icons.<br>One standard.</h2>
+      <div class="dialog-slides">
+        <figure class="dialog-slide is-active" data-experience-slide="0">
+          <img src="assets/porsche-911-gt3.jpg" alt="Porsche 911 GT3" width="1600" height="1074">
+          <figcaption><span>01 / PRECISION</span><strong>Porsche 911 GT3</strong><small>4.0L · 510 PS · 9,000 rpm</small></figcaption>
+        </figure>
+        <figure class="dialog-slide" data-experience-slide="1" hidden>
+          <img src="assets/ferrari-296-gtb-detail.jpg" alt="Ferrari 296 GTB" width="1600" height="1053" loading="lazy">
+          <figcaption><span>02 / EMOTION</span><strong>Ferrari 296 GTB</strong><small>2.9L V6 PHEV · 830 CV · 2.9 s</small></figcaption>
+        </figure>
+        <figure class="dialog-slide" data-experience-slide="2" hidden>
+          <img src="assets/bugatti-chiron-rear.jpg" alt="Bugatti Chiron Pur Sport" width="1600" height="893" loading="lazy">
+          <figcaption><span>03 / PERFORMANCE</span><strong>Bugatti Chiron Pur Sport</strong><small>8.0L W16 · 1,500 PS · 2.3 s</small></figcaption>
+        </figure>
+      </div>
+      <div class="dialog-controls">
+        <div class="dialog-dots" role="group" aria-label="Experience slides">
+          <button class="is-active" type="button" data-experience-to="0" aria-label="Show Porsche" aria-pressed="true"></button>
+          <button type="button" data-experience-to="1" aria-label="Show Ferrari" aria-pressed="false"></button>
+          <button type="button" data-experience-to="2" aria-label="Show Bugatti" aria-pressed="false"></button>
+        </div>
+        <div>
+          <button type="button" data-experience="prev" aria-label="Previous slide">←</button>
+          <button type="button" data-experience="next" aria-label="Next slide">→</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
